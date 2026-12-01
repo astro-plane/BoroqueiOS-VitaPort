@@ -1,0 +1,2392 @@
+{
+ "_OBJC_CLASS_$_GKLeaderboardViewController": {
+  "dylib": "GameKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x2619bc"
+  ]
+ },
+ "_OBJC_CLASS_$_GKLocalPlayer": {
+  "dylib": "GameKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x2619b4"
+  ]
+ },
+ "_OBJC_CLASS_$_GKScore": {
+  "dylib": "GameKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x2619b8"
+  ]
+ },
+ "_MPMoviePlayerPlaybackDidFinishNotification": {
+  "dylib": "MediaPlayer",
+  "cat": "apple-const",
+  "sites": [
+   "0x2603a8"
+  ]
+ },
+ "_OBJC_CLASS_$_MPMoviePlayerViewController": {
+  "dylib": "MediaPlayer",
+  "cat": "objc-class",
+  "sites": [
+   "0x26196c"
+  ]
+ },
+ "_OBJC_CLASS_$_SKPayment": {
+  "dylib": "StoreKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x2619ac"
+  ]
+ },
+ "_OBJC_CLASS_$_SKPaymentQueue": {
+  "dylib": "StoreKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x26197c"
+  ]
+ },
+ "_OBJC_CLASS_$_SKProductsRequest": {
+  "dylib": "StoreKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x2619a4"
+  ]
+ },
+ "_OBJC_CLASS_$_AVAudioPlayer": {
+  "dylib": "AVFoundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261978"
+  ]
+ },
+ "_OBJC_CLASS_$_CAEAGLLayer": {
+  "dylib": "QuartzCore",
+  "cat": "objc-class",
+  "sites": [
+   "0x261938"
+  ]
+ },
+ "_OBJC_CLASS_$_EAGLContext": {
+  "dylib": "OpenGLES",
+  "cat": "objc-class",
+  "sites": [
+   "0x26193c"
+  ]
+ },
+ "_kEAGLColorFormatRGBA8": {
+  "dylib": "OpenGLES",
+  "cat": "apple-const",
+  "sites": [
+   "0x2603b0"
+  ]
+ },
+ "_kEAGLDrawablePropertyColorFormat": {
+  "dylib": "OpenGLES",
+  "cat": "apple-const",
+  "sites": [
+   "0x2603b4"
+  ]
+ },
+ "_kEAGLDrawablePropertyRetainedBacking": {
+  "dylib": "OpenGLES",
+  "cat": "apple-const",
+  "sites": [
+   "0x2603b8"
+  ]
+ },
+ "_OBJC_CLASS_$_UIAlertView": {
+  "dylib": "UIKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x261974"
+  ]
+ },
+ "_OBJC_CLASS_$_UIApplication": {
+  "dylib": "UIKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x261984"
+  ]
+ },
+ "_OBJC_CLASS_$_UIColor": {
+  "dylib": "UIKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x261940"
+  ]
+ },
+ "_OBJC_CLASS_$_UIDevice": {
+  "dylib": "UIKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x261980"
+  ]
+ },
+ "_OBJC_CLASS_$_UIScreen": {
+  "dylib": "UIKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x261950"
+  ]
+ },
+ "_OBJC_CLASS_$_UIView": {
+  "dylib": "UIKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x2619dc"
+  ]
+ },
+ "_OBJC_CLASS_$_UIViewController": {
+  "dylib": "UIKit",
+  "cat": "objc-class",
+  "sites": [
+   "0x261a54",
+   "0x261a7c"
+  ]
+ },
+ "_OBJC_METACLASS_$_UIView": {
+  "dylib": "UIKit",
+  "cat": "objc-runtime",
+  "sites": [
+   "0x2619f0"
+  ]
+ },
+ "_OBJC_METACLASS_$_UIViewController": {
+  "dylib": "UIKit",
+  "cat": "objc-runtime",
+  "sites": [
+   "0x261a68",
+   "0x261a90"
+  ]
+ },
+ "_OBJC_CLASS_$_NSAutoreleasePool": {
+  "dylib": "Foundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261964"
+  ]
+ },
+ "_OBJC_CLASS_$_NSBundle": {
+  "dylib": "Foundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261944"
+  ]
+ },
+ "_OBJC_CLASS_$_NSDateFormatter": {
+  "dylib": "Foundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261994"
+  ]
+ },
+ "_OBJC_CLASS_$_NSFileManager": {
+  "dylib": "Foundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x26198c"
+  ]
+ },
+ "_OBJC_CLASS_$_NSNotificationCenter": {
+  "dylib": "Foundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261934"
+  ]
+ },
+ "_OBJC_CLASS_$_NSNumber": {
+  "dylib": "Foundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261958"
+  ]
+ },
+ "_OBJC_CLASS_$_NSNumberFormatter": {
+  "dylib": "Foundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x2619b0"
+  ]
+ },
+ "_OBJC_CLASS_$_NSString": {
+  "dylib": "Foundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261970"
+  ]
+ },
+ "_OBJC_CLASS_$_NSThread": {
+  "dylib": "Foundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x26195c"
+  ]
+ },
+ "__ZdaPv": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260194"
+  ]
+ },
+ "__ZdlPv": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260198"
+  ]
+ },
+ "__Znam": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x26019c"
+  ]
+ },
+ "__Znwm": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x2601a0"
+  ]
+ },
+ "___cxa_pure_virtual": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x2644a0",
+   "0x2644a4",
+   "0x2660d8",
+   "0x2660e4",
+   "0x2660e8",
+   "0x2660ec",
+   "0x267a38",
+   "0x268cd0",
+   "0x268cd4",
+   "0x268cd8",
+   "0x268cdc",
+   "0x268ce0",
+   "0x268ce8",
+   "0x268cec",
+   "0x268d48",
+   "0x268d54",
+   "0x268d58",
+   "0x268d5c",
+   "0x279ffc",
+   "0x27a000",
+   "0x27a004",
+   "0x27a548",
+   "0x27a54c",
+   "0x27a550",
+   "0x27a554",
+   "0x27a558",
+   "0x27a55c",
+   "0x27a560",
+   "0x281b90",
+   "0x281b94",
+   "0x281b98",
+   "0x281b9c",
+   "0x281c20",
+   "0x281c58",
+   "0x281c98",
+   "0x281cd8",
+   "0x281d18",
+   "0x281d58",
+   "0x281d98",
+   "0x281dd8",
+   "0x281e18",
+   "0x281e58",
+   "0x281e98",
+   "0x281ecc",
+   "0x281efc",
+   "0x281f2c",
+   "0x281f5c",
+   "0x281f8c",
+   "0x281fbc",
+   "0x281fec",
+   "0x28201c",
+   "0x28204c",
+   "0x28207c",
+   "0x2820ac",
+   "0x2820dc",
+   "0x28210c",
+   "0x28213c",
+   "0x28216c",
+   "0x28219c",
+   "0x2821cc",
+   "0x2821fc",
+   "0x28222c",
+   "0x28225c",
+   "0x28228c",
+   "0x2822bc",
+   "0x2822f8",
+   "0x282338",
+   "0x282388",
+   "0x2823c8",
+   "0x282408",
+   "0x282448",
+   "0x2824ac",
+   "0x2824dc",
+   "0x28250c",
+   "0x28253c",
+   "0x28257c",
+   "0x2825ac",
+   "0x2825dc",
+   "0x28260c",
+   "0x28263c",
+   "0x28266c",
+   "0x2826ac",
+   "0x2826dc",
+   "0x28270c",
+   "0x28274c",
+   "0x28277c",
+   "0x2827b8",
+   "0x2827e8",
+   "0x282818",
+   "0x282848",
+   "0x282878",
+   "0x2828f8",
+   "0x282920",
+   "0x282938",
+   "0x282950",
+   "0x28296c",
+   "0x28299c",
+   "0x2829d8",
+   "0x282d28",
+   "0x282d58",
+   "0x282de8",
+   "0x282e18",
+   "0x282e48",
+   "0x282e78",
+   "0x282ea8",
+   "0x283058",
+   "0x2830b8",
+   "0x283148",
+   "0x283178",
+   "0x2831a8",
+   "0x2831d8",
+   "0x287ed8",
+   "0x287f70",
+   "0x287f74",
+   "0x28cea4",
+   "0x28cea8",
+   "0x28ceac",
+   "0x28ceb0",
+   "0x28ceb4",
+   "0x28cebc",
+   "0x28cec0",
+   "0x28cec4",
+   "0x28cec8",
+   "0x28cecc",
+   "0x28ced0",
+   "0x28ced4",
+   "0x28ced8",
+   "0x28cedc",
+   "0x28cee0",
+   "0x28cee4",
+   "0x28e864",
+   "0x28e868",
+   "0x28e86c",
+   "0x28e870",
+   "0x28e874",
+   "0x28e878",
+   "0x28e87c",
+   "0x28e880",
+   "0x28e884",
+   "0x28e964",
+   "0x28e968",
+   "0x28e96c",
+   "0x28e970",
+   "0x28e974",
+   "0x28e978",
+   "0x28e988",
+   "0x28e98c",
+   "0x28e990",
+   "0x28e998",
+   "0x2926f8",
+   "0x2926fc",
+   "0x292840",
+   "0x292844",
+   "0x292848",
+   "0x29284c",
+   "0x292850",
+   "0x292854",
+   "0x292858",
+   "0x29285c",
+   "0x292860",
+   "0x292864",
+   "0x292868",
+   "0x29286c",
+   "0x292870",
+   "0x292874",
+   "0x292878",
+   "0x29287c",
+   "0x292880",
+   "0x292884",
+   "0x292e18",
+   "0x292e1c",
+   "0x292e40",
+   "0x292e48",
+   "0x292e4c",
+   "0x292e50",
+   "0x292e54",
+   "0x292e58",
+   "0x292e5c",
+   "0x292e60",
+   "0x292e64",
+   "0x292e6c",
+   "0x292e70",
+   "0x292e74",
+   "0x292e78",
+   "0x292e7c",
+   "0x292e80",
+   "0x292ee0",
+   "0x292ee4",
+   "0x292ee8",
+   "0x292eec",
+   "0x292ef0",
+   "0x292ef4",
+   "0x292ef8",
+   "0x292efc",
+   "0x292f00",
+   "0x292f04",
+   "0x292f08",
+   "0x292f0c",
+   "0x292f10",
+   "0x292f14",
+   "0x292f18",
+   "0x292f2c",
+   "0x292f34",
+   "0x292f3c",
+   "0x292f40",
+   "0x292f44",
+   "0x292f48",
+   "0x292f4c",
+   "0x292f50",
+   "0x292f54",
+   "0x292f58",
+   "0x292f5c",
+   "0x292f60",
+   "0x292f64",
+   "0x292f68",
+   "0x292f6c",
+   "0x292f80",
+   "0x292f84",
+   "0x292f88",
+   "0x292f8c",
+   "0x292f90",
+   "0x292f94",
+   "0x292f98",
+   "0x292f9c",
+   "0x292fa0",
+   "0x292fa4",
+   "0x292fa8",
+   "0x292fac",
+   "0x292fb0",
+   "0x292fb4",
+   "0x292fb8",
+   "0x292fbc",
+   "0x292fc0",
+   "0x292fc4",
+   "0x292fc8",
+   "0x292fcc",
+   "0x292fd0",
+   "0x292fd4",
+   "0x292fd8",
+   "0x292fdc",
+   "0x292fe0",
+   "0x292fe4",
+   "0x292fe8",
+   "0x292fec",
+   "0x292ff0",
+   "0x293018",
+   "0x29301c",
+   "0x293020",
+   "0x293024",
+   "0x293028",
+   "0x29302c",
+   "0x293030",
+   "0x293034",
+   "0x293038",
+   "0x29303c",
+   "0x293040",
+   "0x293054",
+   "0x293058",
+   "0x29305c",
+   "0x293060",
+   "0x293064",
+   "0x293068",
+   "0x29306c",
+   "0x293070",
+   "0x29307c",
+   "0x293080",
+   "0x293084",
+   "0x293088",
+   "0x29308c",
+   "0x293090",
+   "0x293094",
+   "0x293098",
+   "0x2930bc",
+   "0x2930c0",
+   "0x2930c4",
+   "0x2930c8",
+   "0x2930cc",
+   "0x2930d0",
+   "0x2930d4",
+   "0x2930d8",
+   "0x293524",
+   "0x29352c",
+   "0x293530",
+   "0x294174",
+   "0x294188",
+   "0x29418c",
+   "0x295f24",
+   "0x295f2c",
+   "0x295f34",
+   "0x295f4c",
+   "0x295f50",
+   "0x295f54",
+   "0x295f58",
+   "0x295f5c",
+   "0x295f60",
+   "0x295f64",
+   "0x295f68",
+   "0x295f6c",
+   "0x295f70",
+   "0x295f74",
+   "0x295f78",
+   "0x295f7c",
+   "0x295f80",
+   "0x295f84",
+   "0x295f88",
+   "0x295f8c",
+   "0x295f90",
+   "0x295f94",
+   "0x295f98",
+   "0x295f9c",
+   "0x295fa0",
+   "0x295fa4",
+   "0x295fa8"
+  ]
+ },
+ "__DefaultRuneLocale": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260690"
+  ]
+ },
+ "__NSConcreteStackBlock": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260614"
+  ]
+ },
+ "___stderrp": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260694"
+  ]
+ },
+ "___stdoutp": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260698"
+  ]
+ },
+ "_free": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x280950",
+   "0x260258"
+  ]
+ },
+ "_malloc": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x28094c",
+   "0x260270"
+  ]
+ },
+ "dyld_stub_binder": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2603a0"
+  ]
+ },
+ "_OBJC_CLASS_$_NSDate": {
+  "dylib": "CoreFoundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261990"
+  ]
+ },
+ "_OBJC_CLASS_$_NSDictionary": {
+  "dylib": "CoreFoundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261954"
+  ]
+ },
+ "_OBJC_CLASS_$_NSLocale": {
+  "dylib": "CoreFoundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261988"
+  ]
+ },
+ "_OBJC_CLASS_$_NSObject": {
+  "dylib": "CoreFoundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261a04",
+   "0x261a40",
+   "0x261ab8"
+  ]
+ },
+ "_OBJC_CLASS_$_NSSet": {
+  "dylib": "CoreFoundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x2619a8"
+  ]
+ },
+ "_OBJC_CLASS_$_NSTimeZone": {
+  "dylib": "CoreFoundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261998"
+  ]
+ },
+ "_OBJC_CLASS_$_NSTimer": {
+  "dylib": "CoreFoundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261960"
+  ]
+ },
+ "_OBJC_CLASS_$_NSURL": {
+  "dylib": "CoreFoundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x261968"
+  ]
+ },
+ "_OBJC_CLASS_$_NSUserDefaults": {
+  "dylib": "CoreFoundation",
+  "cat": "objc-class",
+  "sites": [
+   "0x26199c"
+  ]
+ },
+ "_OBJC_METACLASS_$_NSObject": {
+  "dylib": "CoreFoundation",
+  "cat": "objc-runtime",
+  "sites": [
+   "0x2619ec",
+   "0x261a14",
+   "0x261a18",
+   "0x261a28",
+   "0x261a2c",
+   "0x261a64",
+   "0x261a8c",
+   "0x261aa0",
+   "0x261aa4"
+  ]
+ },
+ "___CFConstantStringClassReference": {
+  "dylib": "CoreFoundation",
+  "cat": "other",
+  "sites": [
+   "0x261b48",
+   "0x261b58",
+   "0x261b68",
+   "0x261b78",
+   "0x261b88",
+   "0x261b98",
+   "0x261ba8",
+   "0x261bb8",
+   "0x261bc8",
+   "0x261bd8",
+   "0x261be8",
+   "0x261bf8",
+   "0x261c08",
+   "0x261c18",
+   "0x261c28",
+   "0x261c38",
+   "0x261c48",
+   "0x261c58",
+   "0x261c68",
+   "0x261c78",
+   "0x261c88",
+   "0x261c98",
+   "0x261ca8",
+   "0x261cb8",
+   "0x261cc8",
+   "0x261cd8",
+   "0x261ce8",
+   "0x261cf8",
+   "0x261d08",
+   "0x261d18",
+   "0x261d28",
+   "0x261d38",
+   "0x261d48",
+   "0x261d58",
+   "0x261d68",
+   "0x261d78",
+   "0x261d88",
+   "0x261d98",
+   "0x261da8",
+   "0x261db8",
+   "0x261dc8",
+   "0x261dd8",
+   "0x261de8",
+   "0x261df8",
+   "0x261e08",
+   "0x261e18",
+   "0x261e28",
+   "0x261e38",
+   "0x261e48",
+   "0x261e58",
+   "0x261e68",
+   "0x261e78",
+   "0x261e88",
+   "0x261e98",
+   "0x261ea8",
+   "0x261eb8",
+   "0x261ec8",
+   "0x261ed8",
+   "0x261ee8",
+   "0x261ef8",
+   "0x261f08",
+   "0x261f18",
+   "0x261f28",
+   "0x261f38",
+   "0x261f48",
+   "0x261f58",
+   "0x261f68",
+   "0x261f78",
+   "0x261f88",
+   "0x261f98",
+   "0x261fa8",
+   "0x261fb8",
+   "0x261fc8",
+   "0x261fd8",
+   "0x261fe8",
+   "0x261ff8",
+   "0x262008",
+   "0x262018",
+   "0x262028",
+   "0x262038",
+   "0x262048",
+   "0x262058",
+   "0x262068",
+   "0x262078",
+   "0x262088",
+   "0x262098",
+   "0x2620a8",
+   "0x2620b8",
+   "0x2620c8",
+   "0x2620d8",
+   "0x2620e8",
+   "0x2620f8",
+   "0x262108",
+   "0x262118",
+   "0x262128",
+   "0x262138",
+   "0x262148"
+  ]
+ },
+ "__objc_empty_cache": {
+  "dylib": "libobjc",
+  "cat": "other",
+  "sites": [
+   "0x2619e0",
+   "0x2619f4",
+   "0x261a08",
+   "0x261a1c",
+   "0x261a30",
+   "0x261a44",
+   "0x261a58",
+   "0x261a6c",
+   "0x261a80",
+   "0x261a94",
+   "0x261aa8",
+   "0x261abc"
+  ]
+ },
+ "__objc_empty_vtable": {
+  "dylib": "libobjc",
+  "cat": "other",
+  "sites": [
+   "0x2619e4",
+   "0x2619f8",
+   "0x261a0c",
+   "0x261a20",
+   "0x261a34",
+   "0x261a48",
+   "0x261a5c",
+   "0x261a70",
+   "0x261a84",
+   "0x261a98",
+   "0x261aac",
+   "0x261ac0"
+  ]
+ },
+ "_glActiveTexture": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260000"
+  ]
+ },
+ "_glAlphaFunc": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260004"
+  ]
+ },
+ "_glBindBuffer": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260008"
+  ]
+ },
+ "_glBindFramebufferOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26000c"
+  ]
+ },
+ "_glBindRenderbufferOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260010"
+  ]
+ },
+ "_glBindTexture": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260014"
+  ]
+ },
+ "_glBlendEquationOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260018"
+  ]
+ },
+ "_glBlendFunc": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26001c"
+  ]
+ },
+ "_glBufferData": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260020"
+  ]
+ },
+ "_glBufferSubData": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260024"
+  ]
+ },
+ "_glClear": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260028"
+  ]
+ },
+ "_glClearColor": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26002c"
+  ]
+ },
+ "_glClearDepthf": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260030"
+  ]
+ },
+ "_glClearStencil": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260034"
+  ]
+ },
+ "_glClientActiveTexture": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260038"
+  ]
+ },
+ "_glColor4ub": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26003c"
+  ]
+ },
+ "_glColorMask": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260040"
+  ]
+ },
+ "_glColorPointer": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260044"
+  ]
+ },
+ "_glCompressedTexImage2D": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260048"
+  ]
+ },
+ "_glCompressedTexSubImage2D": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26004c"
+  ]
+ },
+ "_glCopyTexImage2D": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260050"
+  ]
+ },
+ "_glCullFace": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260054"
+  ]
+ },
+ "_glCurrentPaletteMatrixOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260058"
+  ]
+ },
+ "_glDeleteBuffers": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26005c"
+  ]
+ },
+ "_glDeleteFramebuffersOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260060"
+  ]
+ },
+ "_glDeleteRenderbuffersOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260064"
+  ]
+ },
+ "_glDeleteTextures": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260068"
+  ]
+ },
+ "_glDepthFunc": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26006c"
+  ]
+ },
+ "_glDepthMask": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260070"
+  ]
+ },
+ "_glDisable": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260074"
+  ]
+ },
+ "_glDisableClientState": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260078"
+  ]
+ },
+ "_glDrawArrays": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26007c"
+  ]
+ },
+ "_glDrawElements": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260080"
+  ]
+ },
+ "_glEnable": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260084"
+  ]
+ },
+ "_glEnableClientState": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260088"
+  ]
+ },
+ "_glFinish": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26008c"
+  ]
+ },
+ "_glFogf": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260090"
+  ]
+ },
+ "_glFogfv": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260094"
+  ]
+ },
+ "_glFramebufferRenderbufferOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260098"
+  ]
+ },
+ "_glFramebufferTexture2DOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26009c"
+  ]
+ },
+ "_glFrontFace": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600a0"
+  ]
+ },
+ "_glGenBuffers": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600a4"
+  ]
+ },
+ "_glGenFramebuffersOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600a8"
+  ]
+ },
+ "_glGenRenderbuffersOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600ac"
+  ]
+ },
+ "_glGenTextures": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600b0"
+  ]
+ },
+ "_glGenerateMipmapOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600b4"
+  ]
+ },
+ "_glGetError": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600b8"
+  ]
+ },
+ "_glGetFloatv": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600bc"
+  ]
+ },
+ "_glGetIntegerv": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600c0"
+  ]
+ },
+ "_glGetRenderbufferParameterivOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600c4"
+  ]
+ },
+ "_glGetString": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600c8"
+  ]
+ },
+ "_glLightModelfv": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600cc"
+  ]
+ },
+ "_glLightf": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600d0"
+  ]
+ },
+ "_glLightfv": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600d4"
+  ]
+ },
+ "_glLoadIdentity": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600d8"
+  ]
+ },
+ "_glLoadMatrixf": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600dc"
+  ]
+ },
+ "_glLoadPaletteFromModelViewMatrixOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600e0"
+  ]
+ },
+ "_glMaterialf": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600e4"
+  ]
+ },
+ "_glMaterialfv": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600e8"
+  ]
+ },
+ "_glMatrixIndexPointerOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600ec"
+  ]
+ },
+ "_glMatrixMode": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600f0"
+  ]
+ },
+ "_glMultMatrixf": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600f4"
+  ]
+ },
+ "_glNormalPointer": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600f8"
+  ]
+ },
+ "_glReadPixels": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x2600fc"
+  ]
+ },
+ "_glRenderbufferStorageOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260100"
+  ]
+ },
+ "_glScissor": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260104"
+  ]
+ },
+ "_glShadeModel": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260108"
+  ]
+ },
+ "_glStencilFunc": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26010c"
+  ]
+ },
+ "_glStencilMask": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260110"
+  ]
+ },
+ "_glStencilOp": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260114"
+  ]
+ },
+ "_glTexCoordPointer": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260118"
+  ]
+ },
+ "_glTexEnvf": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26011c"
+  ]
+ },
+ "_glTexImage2D": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260120"
+  ]
+ },
+ "_glTexParameterf": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260124"
+  ]
+ },
+ "_glTexParameteri": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260128"
+  ]
+ },
+ "_glTexSubImage2D": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x26012c"
+  ]
+ },
+ "_glVertexPointer": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260130"
+  ]
+ },
+ "_glViewport": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260134"
+  ]
+ },
+ "_glWeightPointerOES": {
+  "dylib": "OpenGLES",
+  "cat": "gles",
+  "sites": [
+   "0x260138"
+  ]
+ },
+ "_UIApplicationMain": {
+  "dylib": "UIKit",
+  "cat": "apple-const",
+  "sites": [
+   "0x26013c"
+  ]
+ },
+ "_UIGraphicsBeginImageContext": {
+  "dylib": "UIKit",
+  "cat": "apple-const",
+  "sites": [
+   "0x260140"
+  ]
+ },
+ "_UIGraphicsEndImageContext": {
+  "dylib": "UIKit",
+  "cat": "apple-const",
+  "sites": [
+   "0x260144"
+  ]
+ },
+ "_UIGraphicsGetCurrentContext": {
+  "dylib": "UIKit",
+  "cat": "apple-const",
+  "sites": [
+   "0x260148"
+  ]
+ },
+ "_UIGraphicsGetImageFromCurrentImageContext": {
+  "dylib": "UIKit",
+  "cat": "apple-const",
+  "sites": [
+   "0x26014c"
+  ]
+ },
+ "_UIImageWriteToSavedPhotosAlbum": {
+  "dylib": "UIKit",
+  "cat": "apple-const",
+  "sites": [
+   "0x260150"
+  ]
+ },
+ "_NSClassFromString": {
+  "dylib": "Foundation",
+  "cat": "apple-const",
+  "sites": [
+   "0x260154"
+  ]
+ },
+ "_NSLog": {
+  "dylib": "Foundation",
+  "cat": "apple-const",
+  "sites": [
+   "0x260158"
+  ]
+ },
+ "_NSSearchPathForDirectoriesInDomains": {
+  "dylib": "Foundation",
+  "cat": "apple-const",
+  "sites": [
+   "0x26015c"
+  ]
+ },
+ "__ZNKSt9basic_iosIcSt11char_traitsIcEEntEv": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260160"
+  ]
+ },
+ "__ZNSi4readEPci": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260164"
+  ]
+ },
+ "__ZNSi5seekgESt4fposI11__mbstate_tE": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260168"
+  ]
+ },
+ "__ZNSo5writeEPKci": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x26016c"
+  ]
+ },
+ "__ZNSt14basic_ifstreamIcSt11char_traitsIcEE5closeEv": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260170"
+  ]
+ },
+ "__ZNSt14basic_ifstreamIcSt11char_traitsIcEEC1EPKcSt13_Ios_Openmode": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260174"
+  ]
+ },
+ "__ZNSt14basic_ifstreamIcSt11char_traitsIcEED1Ev": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260178"
+  ]
+ },
+ "__ZNSt14basic_ofstreamIcSt11char_traitsIcEE4openEPKcSt13_Ios_Openmode": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x26017c"
+  ]
+ },
+ "__ZNSt14basic_ofstreamIcSt11char_traitsIcEE5closeEv": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260180"
+  ]
+ },
+ "__ZNSt14basic_ofstreamIcSt11char_traitsIcEEC1Ev": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260184"
+  ]
+ },
+ "__ZNSt14basic_ofstreamIcSt11char_traitsIcEED1Ev": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260188"
+  ]
+ },
+ "__ZNSt8ios_base4InitC1Ev": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x26018c"
+  ]
+ },
+ "__ZNSt8ios_base4InitD1Ev": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x260190"
+  ]
+ },
+ "___cxa_guard_acquire": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x2601a4"
+  ]
+ },
+ "___cxa_guard_release": {
+  "dylib": "libstdc++",
+  "cat": "c++",
+  "sites": [
+   "0x2601a8"
+  ]
+ },
+ "___divdi3": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601ac"
+  ]
+ },
+ "___divsi3": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601b0"
+  ]
+ },
+ "___fixdfdi": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601b4"
+  ]
+ },
+ "___fixsfdi": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601b8"
+  ]
+ },
+ "___fixunsdfdi": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601bc"
+  ]
+ },
+ "___floatdidf": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601c0"
+  ]
+ },
+ "___floatdisf": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601c4"
+  ]
+ },
+ "___moddi3": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601c8"
+  ]
+ },
+ "___modsi3": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601cc"
+  ]
+ },
+ "___udivdi3": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601d0"
+  ]
+ },
+ "___udivsi3": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601d4"
+  ]
+ },
+ "___umoddi3": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601d8"
+  ]
+ },
+ "___umodsi3": {
+  "dylib": "libgcc_s",
+  "cat": "other",
+  "sites": [
+   "0x2601dc"
+  ]
+ },
+ "__Block_object_assign": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2601e0"
+  ]
+ },
+ "__Block_object_dispose": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2601e4"
+  ]
+ },
+ "___cxa_atexit": {
+  "dylib": "libSystem",
+  "cat": "c++",
+  "sites": [
+   "0x2601e8"
+  ]
+ },
+ "___maskrune": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2601ec"
+  ]
+ },
+ "___sprintf_chk": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2601f0"
+  ]
+ },
+ "___strcpy_chk": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2601f4"
+  ]
+ },
+ "___tolower": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2601f8"
+  ]
+ },
+ "_abort": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2601fc"
+  ]
+ },
+ "_acosf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260200"
+  ]
+ },
+ "_asinf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260204"
+  ]
+ },
+ "_atan2f": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260208"
+  ]
+ },
+ "_atanf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26020c"
+  ]
+ },
+ "_atoi": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260210"
+  ]
+ },
+ "_calloc": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260214"
+  ]
+ },
+ "_ceilf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260218"
+  ]
+ },
+ "_closedir": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26021c"
+  ]
+ },
+ "_cosf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260220"
+  ]
+ },
+ "_exit": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260224"
+  ]
+ },
+ "_fclose": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260228"
+  ]
+ },
+ "_fflush": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26022c"
+  ]
+ },
+ "_fgetc": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260230"
+  ]
+ },
+ "_fgets": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260234"
+  ]
+ },
+ "_floorf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260238"
+  ]
+ },
+ "_fmod": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26023c"
+  ]
+ },
+ "_fmodf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260240"
+  ]
+ },
+ "_fopen": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260244"
+  ]
+ },
+ "_fprintf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260248"
+  ]
+ },
+ "_fputc": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26024c"
+  ]
+ },
+ "_fputs": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260250"
+  ]
+ },
+ "_fread": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260254"
+  ]
+ },
+ "_fseek": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26025c"
+  ]
+ },
+ "_ftell": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260260"
+  ]
+ },
+ "_fwrite": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260264"
+  ]
+ },
+ "_getpid": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260268"
+  ]
+ },
+ "_gettimeofday": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26026c"
+  ]
+ },
+ "_memcmp": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260274"
+  ]
+ },
+ "_memcpy": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260278"
+  ]
+ },
+ "_memmove": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26027c"
+  ]
+ },
+ "_memset": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260280"
+  ]
+ },
+ "_memset_pattern16": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260284"
+  ]
+ },
+ "_mktemp": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260288"
+  ]
+ },
+ "_opendir": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26028c"
+  ]
+ },
+ "_pow": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260290"
+  ]
+ },
+ "_printf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260294"
+  ]
+ },
+ "_pthread_attr_destroy": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260298"
+  ]
+ },
+ "_pthread_attr_init": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26029c"
+  ]
+ },
+ "_pthread_attr_setstackaddr": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602a0"
+  ]
+ },
+ "_pthread_attr_setstacksize": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602a4"
+  ]
+ },
+ "_pthread_cancel": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602a8"
+  ]
+ },
+ "_pthread_create": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602ac"
+  ]
+ },
+ "_pthread_equal": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602b0"
+  ]
+ },
+ "_pthread_exit": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602b4"
+  ]
+ },
+ "_pthread_join": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602b8"
+  ]
+ },
+ "_pthread_mutex_destroy": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602bc"
+  ]
+ },
+ "_pthread_mutex_init": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602c0"
+  ]
+ },
+ "_pthread_mutex_lock": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602c4"
+  ]
+ },
+ "_pthread_mutex_unlock": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602c8"
+  ]
+ },
+ "_pthread_self": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602cc"
+  ]
+ },
+ "_puts": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602d0"
+  ]
+ },
+ "_qsort": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602d4"
+  ]
+ },
+ "_readdir": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602d8"
+  ]
+ },
+ "_realloc": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602dc"
+  ]
+ },
+ "_sbrk": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602e0"
+  ]
+ },
+ "_sched_yield": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602e4"
+  ]
+ },
+ "_sem_close": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602e8"
+  ]
+ },
+ "_sem_getvalue": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602ec"
+  ]
+ },
+ "_sem_open": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602f0"
+  ]
+ },
+ "_sem_post": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602f4"
+  ]
+ },
+ "_sem_trywait": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602f8"
+  ]
+ },
+ "_sem_wait": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x2602fc"
+  ]
+ },
+ "_sinf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260300"
+  ]
+ },
+ "_sleep": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260304"
+  ]
+ },
+ "_sprintf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260308"
+  ]
+ },
+ "_sscanf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26030c"
+  ]
+ },
+ "_stat": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260310"
+  ]
+ },
+ "_strcasecmp": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260314"
+  ]
+ },
+ "_strcat": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260318"
+  ]
+ },
+ "_strchr": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26031c"
+  ]
+ },
+ "_strcmp": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260320"
+  ]
+ },
+ "_strcpy": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260324"
+  ]
+ },
+ "_strcspn": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260328"
+  ]
+ },
+ "_strlen": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26032c"
+  ]
+ },
+ "_strncasecmp": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260330"
+  ]
+ },
+ "_strncat": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260334"
+  ]
+ },
+ "_strncmp": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260338"
+  ]
+ },
+ "_strncpy": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26033c"
+  ]
+ },
+ "_strrchr": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260340"
+  ]
+ },
+ "_strstr": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260344"
+  ]
+ },
+ "_strtod": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260348"
+  ]
+ },
+ "_strtok": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26034c"
+  ]
+ },
+ "_tanf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260350"
+  ]
+ },
+ "_time": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260354"
+  ]
+ },
+ "_uname": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260358"
+  ]
+ },
+ "_ungetc": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26035c"
+  ]
+ },
+ "_usleep": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260360"
+  ]
+ },
+ "_vfprintf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260364"
+  ]
+ },
+ "_vfscanf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260368"
+  ]
+ },
+ "_vprintf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x26036c"
+  ]
+ },
+ "_vsnprintf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260370"
+  ]
+ },
+ "_vsprintf": {
+  "dylib": "libSystem",
+  "cat": "other",
+  "sites": [
+   "0x260374"
+  ]
+ },
+ "_objc_enumerationMutation": {
+  "dylib": "libobjc",
+  "cat": "objc-runtime",
+  "sites": [
+   "0x260378"
+  ]
+ },
+ "_objc_msgSend": {
+  "dylib": "libobjc",
+  "cat": "objc-runtime",
+  "sites": [
+   "0x26037c"
+  ]
+ },
+ "_objc_msgSendSuper2": {
+  "dylib": "libobjc",
+  "cat": "objc-runtime",
+  "sites": [
+   "0x260380"
+  ]
+ },
+ "_objc_msgSend_stret": {
+  "dylib": "libobjc",
+  "cat": "objc-runtime",
+  "sites": [
+   "0x260384"
+  ]
+ },
+ "_objc_setProperty": {
+  "dylib": "libobjc",
+  "cat": "objc-runtime",
+  "sites": [
+   "0x260388"
+  ]
+ }
+}

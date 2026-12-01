@@ -1,0 +1,27 @@
+# build output
+build/
+*.elf
+*.velf
+*.vpk
+eboot.bin
+# crash dumps, logs, captures
+*.psp2dmp
+loader*.txt
+dump_*.txt
+# screenshots and scratch folders
+*.jpg
+*.png
+SCREENSHOT/
+# editor / macOS clutter
+.DS_Store
+# old backup copies (git keeps history from now on)
+*.bak
+*.backup
+*.orig
+*.before-*
+# never commit game content: bring your own copy of the game
+*.ipa
+*.iso
+Payload/
+*.mp4
+*.caf
