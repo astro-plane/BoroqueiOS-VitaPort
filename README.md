@@ -4,6 +4,8 @@ A loader that runs the iOS version of **BAROQUE: The Dark Twisted Fantasy** (Sti
 
 **This repository contains no game content.** You need your own copy of the iOS game. The game files go in `ux0:data/baroque/` on the Vita.
 
+**Required game version:** the iOS IPA **version 1.0** (bundle `jp.co.sting.baroque`, armv7, iOS 6.0 SDK, December 2012, universal iPhone/iPad). The loader patches fixed addresses in this binary (for example the purchase check at `0x70ec` and the camera hooks), so other versions won't line up.
+
 ## Status
 
 **Working**
