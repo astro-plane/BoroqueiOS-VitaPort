@@ -33,14 +33,66 @@ A loader that runs the iOS version of **BAROQUE: The Dark Twisted Fantasy** (Sti
 
 ## Building
 
-Needs [vitasdk](https://vitasdk.org) with vitaGL and kubridge installed, on macOS or Linux.
+### What you need
+
+**On the computer** (macOS or Linux):
+- [vitasdk](https://vitasdk.org), with `VITASDK` set and `$VITASDK/bin` on your `PATH`.
+- `cmake` (3.10 or newer), `make`, `curl` and `lftp` (`brew install cmake lftp` on macOS).
+- **vitaGL built from source with depth/stencil storage**, which the port's frame pipeline needs:
+  ```
+  git clone https://github.com/Rinnegatamante/vitaGL.git ~/vitaGL
+  cd ~/vitaGL && make STORE_DEPTH_STENCIL=1 install
+  ```
+  `install` copies `libvitaGL.a` and `vitaGL.h` into `$VITASDK/arm-vita-eabi/`.
+- vitaGL's dependencies **vitaShaRK**, **SceShaccCgExt** and **math-neon**. These usually come with vitasdk's package manager (`vdpm`); check that `libvitashark.a`, `libSceShaccCgExt.a` and `libmathneon.a` are in `$VITASDK/arm-vita-eabi/lib`.
+- **kubridge**: `kubridge.h` in `$VITASDK/arm-vita-eabi/include` and `libkubridge_stub.a` in `$VITASDK/arm-vita-eabi/lib`.
+
+If you have more than one vitasdk installed, make sure `VITASDK` points at the one with vitaGL and kubridge in it. A missing `kubridge.h` error usually means the wrong SDK is selected.
+
+**On the Vita:**
+- A hacked Vita (HENkaku/h-encore or Ensō) with **VitaShell**.
+- The **kubridge kernel plugin**: `kubridge.skprx` in `ur0:tai/`, listed under `*KERNEL` in `ur0:tai/config.txt`, then reboot.
+- The game files: copy the **contents** of `Payload/BAROQUE.app` from your IPA (version 1.0, see above) into `ux0:data/baroque/`. That folder also holds `vita.cfg` and the logs.
+
+### First build and install
 
 ```
 export VITASDK=$HOME/vitasdk && export PATH=$VITASDK/bin:$PATH
-bash go.sh
+cd ~/baroque_vita
+mkdir -p build && cd build
+cmake -DCMAKE_POLICY_VERSION_MINIMUM=3.5 .. && make
 ```
 
-`go.sh` builds with several optimisation variants until one succeeds, then uploads `eboot.bin` to the Vita over VitaShell's FTP (start it with SELECT). Close the game on the Vita before uploading.
+This produces `build/baroque.vpk` (title ID `BARQ00001`). Copy it to the Vita and install it once with VitaShell. That creates the LiveArea bubble "Baroque (loader WIP)".
+
+### Everyday builds
+
+After the first install, only `eboot.bin` changes, and `go.sh` handles it:
+
+```
+export VITASDK=$HOME/vitasdk && export PATH=$VITASDK/bin:$PATH
+bash ~/baroque_vita/go.sh
+```
+
+`go.sh`:
+1. Builds with several optimisation variants (`-O2`, `-Os`, …) until one succeeds, because the Vita's ELF converter is picky. A link error stops it at once and prints the missing symbols.
+2. Uploads `build/baroque.self` to `ux0:app/BARQ00001/eboot.bin` over VitaShell's FTP.
+
+Before running it:
+- **Set your Vita's IP address.** `go.sh` and `logs.sh` use `192.168.0.19:1337`; change it if your Vita has a different address.
+- On the Vita, **close the game** and start VitaShell's FTP server with **SELECT**.
+- Close FileZilla or any other FTP client: VitaShell allows very few connections.
+
+The build prints `BUILD OK, variant: [...]` and then `UPLOAD DONE`. Launch the game from its bubble.
+
+### Common build problems
+
+| Message | Cause | Fix |
+|---|---|---|
+| `kubridge.h: No such file or directory` | `VITASDK` points at an SDK without kubridge | Export the right `VITASDK`, or install kubridge into this one |
+| `implicit declaration of function ...` | A missing include | Add the `psp2/...` header that declares it |
+| `LINK PROBLEM` from `go.sh` | A stub library isn't installed | Install the library named in the `undefined reference` lines |
+| `SceAvPlayer stub not found: movies disabled` | No AvPlayer stub in this SDK | Not fatal: the build works, and movies are skipped |
 
 ## Testing loop
 
